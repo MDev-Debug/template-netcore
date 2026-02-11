@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "MD",
+  "classifications": [ "WebApi", "CleanArchitecture", "DDD" ],
+  "identity": "CleanArchitecture.Net10.Solution",
+  "name": ".NET 10 Clean Architecture Solution",
+  "shortName": "md-sln",
+  "tags": {
+    "language": "C#",
+    "type": "solution"
+  },
+  "sourceName": "DemoTemplatesNetCore",
+  "preferNameDirectory": true
+}
